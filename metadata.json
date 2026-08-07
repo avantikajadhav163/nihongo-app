@@ -1,0 +1,6 @@
+{
+  "name": "JLPT N4 Japanese Study Studio",
+  "description": "Comprehensive Japanese study notes, N4 grammar reference, technical Romaji examples, flashcards, practice quizzes, and interview preparation for engineers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
